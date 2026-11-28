@@ -1,0 +1,6 @@
+# Road Trip Stop Planner runs with ZERO mandatory external dependencies
+# using the Python 3.10+ Standard Library (csv, json, dataclasses, datetime, collections, tkinter, unittest).
+#
+# Optional packages for enhanced plotting or test runner:
+# matplotlib>=3.7.0
+# pytest>=7.4.0

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+exports/*
+!exports/.gitkeep
+data/stops.json
+data/stops.csv
+data/*.bak
+*.tmp
+.pytest_cache/
